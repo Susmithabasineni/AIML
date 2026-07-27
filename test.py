@@ -1,0 +1,1 @@
+print("sush + entry course")
